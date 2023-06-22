@@ -1,3 +1,3 @@
 Welcome to the isf wiki!
 ====
-- [Technical Project Getting Started Checklist](TPGSChecklist)
+- [Technical Project Getting Started Checklist](Technical%20Project%20Getting%20Started%20Checklist)
