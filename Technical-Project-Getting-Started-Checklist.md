@@ -1,5 +1,4 @@
-Technical Project Getting Started Checklist
-====
+(This list was copied from [this page](https://wiki.lfaidata.foundation/pages/viewpage.action?spaceKey=DL&title=Technical+Project+Getting+Started+Checklist) on June 22, 2023)
 - [ ] Upon LF AI & Data TAC Project acceptance, a series of asset transfers will be set in motion. Standard transfer list includes:
     - [ ] Trademark
     - [ ] Website Domain (if Project has an existing site)
